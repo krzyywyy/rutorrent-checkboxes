@@ -1,0 +1,15 @@
+{
+  "manifest_version": 3,
+  "name": "ruTorrent Checkboxes",
+  "version": "1.0.0",
+  "description": "Select torrents with checkboxes and use a simpler context menu in ruTorrent on Whatbox.",
+  "content_scripts": [
+    {
+      "matches": ["https://*.whatbox.ca/webui*", "https://*.whatbox.ca/rutorrent*", "https://*.box.ca/*"],
+      "css": ["overlay.css"],
+      "js": ["overlay.js"],
+      "world": "MAIN",
+      "run_at": "document_idle"
+    }
+  ]
+}

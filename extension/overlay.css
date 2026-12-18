@@ -1,0 +1,107 @@
+#List[data-rtc-ready] td:has(> .rtc-checkbox) {
+  position: relative;
+  box-sizing: border-box;
+  padding-inline-start: 24px;
+}
+
+#List[data-rtc-ready] thead td:has(> .rtc-options) {
+  padding-inline-start: 48px;
+}
+
+#List[data-rtc-ready] .rtc-checkbox,
+#List[data-rtc-ready] .rtc-options {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-start: 5px;
+  transform: translateY(-50%);
+  margin: 0;
+  cursor: pointer;
+  z-index: 1;
+}
+
+#List[data-rtc-ready] .rtc-checkbox {
+  appearance: auto;
+  inline-size: 15px;
+  block-size: 15px;
+  accent-color: #3b72dc;
+}
+
+#List[data-rtc-ready] .rtc-options {
+  inset-inline-start: 24px;
+  inline-size: 21px;
+  padding: 0;
+  font: 700 16px/18px system-ui, sans-serif;
+  border: 0;
+  border-radius: 4px;
+  color: inherit;
+  background: transparent;
+}
+
+#List[data-rtc-ready] .rtc-options:hover:enabled {
+  background: #80808030;
+}
+
+#List[data-rtc-ready] .rtc-options:disabled {
+  opacity: .4;
+  cursor: default;
+}
+
+.rtc-menu {
+  color-scheme: light dark;
+  position: fixed;
+  z-index: 2147483647;
+  box-sizing: border-box;
+  width: min(250px, calc(100vw - 8px));
+  max-height: calc(100vh - 8px);
+  overflow: auto;
+  padding: 5px;
+  border-radius: 8px;
+  border: 1px solid light-dark(#ced6e3, #434b5b);
+  background: light-dark(#fff, #222733);
+  color: light-dark(#20293b, #f3f5f9);
+  box-shadow: 0 8px 26px #0004;
+  font: 13px/1.35 system-ui, sans-serif;
+}
+
+.rtc-menu-title {
+  padding: 7px 10px 6px;
+  color: light-dark(#52617a, #bdc9df);
+  font-weight: 650;
+}
+
+.rtc-menu > button {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 31px;
+  margin: 0;
+  padding: 5px 10px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: start;
+  cursor: pointer;
+}
+
+.rtc-menu > button:enabled:hover,
+.rtc-menu > button:focus-visible {
+  background: light-dark(#eaf1ff, #35435c);
+  outline: 1px solid light-dark(#7998d3, #819aca);
+  outline-offset: -1px;
+}
+
+.rtc-menu > button:disabled {
+  opacity: .50;
+  cursor: default;
+}
+
+.rtc-menu > button.rtc-menu-separator {
+  margin-block-start: 5px;
+  border-block-start: 1px solid light-dark(#e0e5ee, #414959);
+}
+
+.rtc-menu > button.rtc-menu-danger {
+  color: light-dark(#a32335, #ffaeb9);
+}
